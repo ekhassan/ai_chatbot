@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBS AI Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Playfair+Display&family=Raleway&family=Six+Caps&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="n8n-page-content">
+        <h1>Welcome to Our Website</h1>
+        <p>This is a sample page with an AI chatbot assistant in the bottom right corner.</p>
+        <p>Click the chat bubble to start a conversation!</p>
+        <p>Hover over bot messages to see feedback buttons.</p>
+        <i data-lucide="menu"></i>
+    </div>
+
+    <!-- Chatbot UI -->
+    <div class="n8n-chatbot-container">
+        <!-- Chat bubble toggle -->
+        <div class="n8n-chat-bubble">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 2H4C2.9 2 2 2.9 2 4V22L6 18H20C21.1 18 22 17.1 22 16V4C22 2.9 21.1 2 20 2Z"
+                    fill="currentColor" />
+            </svg>
+        </div>
+
+        <!-- Chat window -->
+        <div class="n8n-chat-window">
+            <!-- Chat header -->
+            <div class="n8n-chat-header">
+                <div class="n8n-chat-title">
+                    <div class="n8n-avatar">
+                        <img src="./logo.svg" alt="">
+                    </div>
+                    <span>BBS Assistant</span>
+                </div>
+                <button class="n8n-close-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z"
+                            fill="currentColor" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Chat messages area -->
+            <div class="n8n-chat-messages">
+                <!-- Initial bot message -->
+                <div class="n8n-message n8n-bot-message">
+                    <div class="n8n-message-avatar">
+                        <img src="./logo.svg" alt="">
+                    </div>
+                    <div class="n8n-message-content">
+                        <div class="n8n-message-text">
+                            Welcome! I'm your BBS AI assistant. How can I help you today?
+                        </div>
+                        <div class="n8n-message-date">Today</div>
+                        <div class="n8n-message-feedback">
+                            <button class="n8n-feedback-btn n8n-thumbs-up" data-message-id="0">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M1 21H5V9H1V21ZM23 10C23 8.9 22.1 8 21 8H14.69L15.64 3.43L15.67 3.11C15.67 2.7 15.5 2.32 15.23 2.05L14.17 1L7.59 7.59C7.22 7.95 7 8.45 7 9V19C7 20.1 7.9 21 9 21H18C18.83 21 19.54 20.5 19.84 19.78L22.86 12.73C22.95 12.5 23 12.26 23 12V10Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </button>
+                            <button class="n8n-feedback-btn n8n-thumbs-down" data-message-id="0">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M15 3H6C5.17 3 4.46 3.5 4.16 4.22L1.14 11.27C1.05 11.5 1 11.74 1 12V14C1 15.1 1.9 16 3 16H9.31L8.36 20.57L8.33 20.89C8.33 21.3 8.5 21.68 8.77 21.95L9.83 23L16.41 16.41C16.78 16.05 17 15.55 17 15V5C17 3.9 16.1 3 15 3ZM23 10H19V3H23V10Z"
+                                        fill="currentColor" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Typing indicator -->
+            <div class="n8n-typing-indicator">
+                <div class="n8n-typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>AI is typing</span>
+            </div>
+
+            <!-- Chat input area -->
+            <div class="n8n-chat-input-container">
+                <div class="n8n-input-wrapper">
+                    <textarea class="n8n-chat-input" placeholder="Type your message..." required></textarea>
+                    <button class="n8n-send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M2.01 21L23 12L2.01 3L2 10L17 12L2 14L2.01 21Z" fill="currentColor" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js" defer></script>
+</body>
+
+</html>
